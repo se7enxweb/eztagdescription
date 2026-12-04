@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/eztagdescription-ls",
-    "description": "OpenContent eZTagsDescription add a description to eZTags tags",
+    "name": "se7enxweb/eztagdescription",
+    "description": "Adds descriptions to eZTags tags in Exponential.",
     "type": "exponential-extension",
     "authors": [        
         {
